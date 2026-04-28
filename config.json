@@ -1,0 +1,14 @@
+{
+  "video_folder": "",
+  "output_folder": "F:\\video_price_checker",
+  "ffmpeg_path": "",
+  "libs_dir": "F:\\video_price_checker\\libs",
+  "cache_dir": "F:\\video_price_checker\\cache",
+  "temp_dir": "F:\\video_price_checker\\temp",
+  "log_dir": "F:\\video_price_checker\\logs",
+  "whisper_model": "small",
+  "frame_interval": 3,
+  "max_workers": 2,
+  "price_patterns": [],
+  "custom_patterns": ""
+}
